@@ -1,5 +1,5 @@
 # Notes
-# - `imagequant`, `matio`, `niftiio`, `openexr` are missing
+# - `matio`, `niftiio`, `openexr` are missing
 
 {% set version = "8.18.7" %}
 
@@ -70,7 +70,6 @@ requirements:
     - poppler
     # needed to find OpenSlide on Linux
     # https://github.com/conda-forge/xorg-libx11-feedstock/issues/51
-    - quantizr
     - xorg-xorgproto                         # [linux]
     - zlib
   run:
